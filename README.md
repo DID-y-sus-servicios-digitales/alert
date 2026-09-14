@@ -19,4 +19,6 @@ Ways of use:
 
 ![Example](Example.png)
 
+Add it to your htmls:
 
+`<script src="https://did-y-sus-servicios-digitales.github.io/alert/alert.js"></script>`
