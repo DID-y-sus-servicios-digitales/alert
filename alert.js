@@ -2,7 +2,7 @@ let respuesta1 = false;
 let respuesta2 = false;
 
 
-class Jorge {
+class beautifulAlert {
     constructor() {
         this.addStyles();
     }
