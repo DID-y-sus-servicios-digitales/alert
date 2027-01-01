@@ -182,7 +182,6 @@ class beautifulAlert {
 
 window.beautifulAlert = beautifulAlert;
 window.styled = new beautifulAlert();
-const styled = new beautifulAlert();
 
 
 
