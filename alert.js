@@ -180,9 +180,9 @@ class beautifulAlert {
         }
 }
 
-window.Jorge = Jorge;
+window.beautifulAlert = beautifulAlert;
+window.styled = new beautifulAlert();
 
-const styled = new Jorge();
 
 
 
